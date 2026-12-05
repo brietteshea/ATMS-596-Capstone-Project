@@ -1,4 +1,4 @@
-# ATMS-596-Capstone-Project
+![Header](https://capsule-render.vercel.app/api?type=rounded&height=300&color=29465B&section=header&reversal=false&text=ATMS-596-Capstone-Project&textBg=false&fontColor=F2F5F7&fontSize=55&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60)
 
 ## Project Overview
 The overarching goal of this two-semester study is to investigate what meteorological conditions favor transported wildfire smoke reaching the surface and contributing to elevated PM2.5 concentrations in Illinois. 
